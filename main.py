@@ -362,12 +362,6 @@ class Game:
     def draw_background(self, surface):
         surface.blit(background_img, (0, 0))
 
-    def draw_ground(self, surface):
-        ground_y = HEIGHT - 120
-        w = ground_img.get_width()
-        surface.blit(ground_img, (-self.ground_offset, ground_y))
-        surface.blit(ground_img, (-self.ground_offset + w, ground_y))
-
     def draw_playing(self, surface, dim=False):
         self.draw_background(surface)
         for pipe in self.pipes:
